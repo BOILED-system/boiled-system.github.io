@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>数字で見る BOILED｜東京大学ストリートダンスサークル BOILED</title>
+    <meta name="description" content="東京大学ストリートダンスサークルBOILEDのメンバーの属性を紹介。初心者・経験者の割合、学年、男女比などサークルの雰囲気が分かります。">
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+
+    <style>
+    .charts-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 24px 0 8px;
+    }
+    .chart-card {
+        background: #111;
+        border: 1px solid #333;
+        border-radius: 12px;
+        padding: 16px 12px 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    @media (min-width: 600px) {
+        .charts-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+        .chart-card--wide {
+            grid-column: span 2;
+        }
+    }
+    .chart-title {
+        font-size: 0.8rem;
+        color: #aaa;
+        letter-spacing: 0.05em;
+        text-align: center;
+        margin: 0;
+    }
+    .chart-inner {
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+    .chart-inner::before {
+        content: '';
+        flex: 1;
+    }
+    .chart-canvas-wrap {
+        width: 130px;
+        height: 130px;
+        flex-shrink: 0;
+        margin: 0 12px;
+    }
+    .chart-legend-list {
+        flex: 1;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        min-width: 0;
+    }
+    .chart-legend-list li {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.72rem;
+        color: #ccc;
+    }
+    .chart-swatch {
+        width: 9px;
+        height: 9px;
+        border-radius: 2px;
+        flex-shrink: 0;
+    }
+    </style>
+
+    <link rel="icon" href="assets/img/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-inner">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W437ZSQW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="logo" href="index.html">
+            <img src="assets/img/logo_wide_transparent_white.png" alt="BOILED">
+        </a>
+
+        <button class="hamburger" type="button" aria-label="メニューを開く"
+                aria-controls="site-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="site-nav">
+            <a class="nav-link" href="index.html">ホーム</a>
+            <a class="nav-link" href="genre.html">ジャンル紹介</a>
+            <a class="nav-link" href="schedule.html">活動内容</a>
+            <a class="nav-link" href="member.html">メンバーの属性</a>
+            <a class="nav-link" href="contest.html">大会実績</a>
+            <a class="nav-link" href="join.html">入会の流れ</a>
+            <a class="nav-link" href="index.html#faq">よくある質問</a>
+
+            <!-- Instagram -->
+            <a class="nav-icon" href="https://www.instagram.com/boiled_todai/"
+               target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.75 2h8.5C19.55 2 22 4.45 22 7.75v8.5C22 19.55 19.55 22 16.25 22h-8.5C4.45 22 2 19.55 2 16.25v-8.5C2 4.45 4.45 2 7.75 2zm0 1.5C5.3 3.5 3.5 5.3 3.5 7.75v8.5c0 2.45 1.8 4.25 4.25 4.25h8.5c2.45 0 4.25-1.8 4.25-4.25v-8.5c0-2.45-1.8-4.25-4.25-4.25h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-1.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                </svg>
+            </a>
+            <!-- X -->
+            <a class="nav-icon"
+                href="https://x.com/BOILED_TODAI"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.2L6.6 22H2l7.4-8.5L1 2h6.3l4.3 5.6L18.9 2zm-1.1 18h1.7L6.2 3.9H4.4L17.8 20z"/>
+                </svg>
+            </a>
+
+            <!-- YouTube (red + white) -->
+            <a class="nav-icon" href="https://www.youtube.com/@boiledfile"
+            target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <!-- red rounded rect -->
+                <path fill="#ff0000"
+                d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.7 4.6 12 4.6 12 4.6s-5.7 0-7.5.5A3 3 0 0 0 2.4 7.2 31.3 31.3 0 0 0 2 12a31.3 31.3 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 22 12a31.3 31.3 0 0 0-.4-4.8z"/>
+                <!-- play -->
+                <path fill="#ffffff" d="M10 15.5v-7l6 3.5-6 3.5z"/>
+            </svg>
+            </a>
+
+            <!-- LINE -->
+            <a class="nav-icon" href="https://lin.ee/JLG8Wu1" target="_blank" rel="noopener noreferrer" aria-label="LINE">
+                <svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <!-- 320 -> 24 scale = 0.075 -->
+                <g transform="scale(0.075)">
+                    <!-- green rounded square -->
+                    <rect width="320" height="320" rx="72.14" fill="#06c755"/>
+
+                    <!-- white speech bubble -->
+                    <path fill="#ffffff" d="M266.66,144.92c0-47.74-47.86-86.58-106.69-86.58S53.28,97.18,53.28,144.92c0,42.8,38,78.65,89.22,85.42,3.48.75,8.21,2.29,9.4,5.26,1.08,2.7.71,6.93.35,9.65,0,0-1.25,7.53-1.52,9.13-.47,2.7-2.15,10.55,9.24,5.76s61.44-36.18,83.82-61.95h0C259.25,181.24,266.66,164,266.66,144.92Z"/>
+
+                    <!-- LINE letters (green) -->
+                    <path fill="#06c755" d="M231.16,172.49h-30a2,2,0,0,1-2-2v0h0V123.94h0v0a2,2,0,0,1,2-2h30a2,2,0,0,1,2,2v7.57a2,2,0,0,1-2,2H210.79v7.85h20.37a2,2,0,0,1,2,2V151a2,2,0,0,1-2,2H210.79v7.86h20.37a2,2,0,0,1,2,2v7.56A2,2,0,0,1,231.16,172.49Z"/>
+                    <path fill="#06c755" d="M120.29,172.49a2,2,0,0,0,2-2v-7.56a2,2,0,0,0-2-2H99.92v-37a2,2,0,0,0-2-2H90.32a2,2,0,0,0-2,2v46.53h0v0a2,2,0,0,0,2,2h30Z"/>
+                    <rect x="128.73" y="121.85" width="11.64" height="50.64" rx="2.04" fill="#06c755"/>
+                    <path fill="#06c755" d="M189.84,121.85h-7.56a2,2,0,0,0-2,2v27.66l-21.3-28.77a1.2,1.2,0,0,0-.17-.21v0l-.12-.12,0,0-.11-.09-.06,0-.11-.08-.06,0-.11-.06-.07,0-.11,0-.07,0-.12,0-.08,0-.12,0h-.08l-.11,0h-7.71a2,2,0,0,0-2,2v46.56a2,2,0,0,0,2,2h7.57a2,2,0,0,0,2-2V142.81l21.33,28.8a2,2,0,0,0,.52.52h0l.12.08.06,0,.1.05.1,0,.07,0,.14,0h0a2.42,2.42,0,0,0,.54.07h7.52a2,2,0,0,0,2-2V123.89A2,2,0,0,0,189.84,121.85Z"/>
+                </g>
+                </svg>
+            </a>
+        </nav>
+    </div>
+</header>
+
+
+<main class="main">
+  <section class="section">
+    <div class="container">
+      <div class="sectionHead">
+        <h2 class="sectionHead__title">We Are BOILEDers</h2>
+        <p class="sectionHead__sub">数字で見るBOILED</p>
+      </div>
+
+      <div class="charts-grid">
+
+        <!-- row: 2 -->
+        <div class="chart-card">
+          <p class="chart-title">男女比</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-gender"></canvas></div>
+            <ul class="chart-legend-list" id="l-gender"></ul>
+          </div>
+        </div>
+        <div class="chart-card">
+          <p class="chart-title">所属大学</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-univ"></canvas></div>
+            <ul class="chart-legend-list" id="l-univ"></ul>
+          </div>
+        </div>
+
+        <!-- row: 1 -->
+        <div class="chart-card chart-card--wide">
+          <p class="chart-title">ダンス経験</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-dance"></canvas></div>
+            <ul class="chart-legend-list" id="l-dance"></ul>
+          </div>
+        </div>
+
+        <!-- row: 2 -->
+        <div class="chart-card">
+          <p class="chart-title">入会した学年</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-grade"></canvas></div>
+            <ul class="chart-legend-list" id="l-grade"></ul>
+          </div>
+        </div>
+        <div class="chart-card">
+          <p class="chart-title">理系・文系</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-faculty"></canvas></div>
+            <ul class="chart-legend-list" id="l-faculty"></ul>
+          </div>
+        </div>
+
+        <!-- row: 1 -->
+        <div class="chart-card chart-card--wide">
+          <p class="chart-title">生活形態</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-living"></canvas></div>
+            <ul class="chart-legend-list" id="l-living"></ul>
+          </div>
+        </div>
+
+        <!-- row: 2 -->
+        <div class="chart-card">
+          <p class="chart-title">居住地</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-area"></canvas></div>
+            <ul class="chart-legend-list" id="l-area"></ul>
+          </div>
+        </div>
+        <div class="chart-card">
+          <p class="chart-title">アルバイト頻度</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-part"></canvas></div>
+            <ul class="chart-legend-list" id="l-part"></ul>
+          </div>
+        </div>
+
+        <!-- row: 2 -->
+        <div class="chart-card">
+          <p class="chart-title">現在兼サー</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-double-now"></canvas></div>
+            <ul class="chart-legend-list" id="l-double-now"></ul>
+          </div>
+        </div>
+        <div class="chart-card">
+          <p class="chart-title">過去兼サー経験</p>
+          <div class="chart-inner">
+            <div class="chart-canvas-wrap"><canvas id="c-double-past"></canvas></div>
+            <ul class="chart-legend-list" id="l-double-past"></ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer" aria-label="フッター">
+  <div class="footer-inner">
+
+    <!-- 左：ロゴ -->
+    <a class="footer-logo" href="index.html" aria-label="BOILED ホームへ">
+      <img src="assets/img/logo_wide_transparent_white.png" alt="東京大学ストリートダンスサークル BOILED">
+    </a>
+
+    <!-- 右：SNS -->
+    <nav class="footer-sns" aria-label="公式SNS">
+      <!-- Instagram -->
+      <a class="footer-sns__link"
+         href="https://www.instagram.com/boiled_todai/"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="footer-sns__icon">
+          <path d="M7.75 2h8.5C19.55 2 22 4.45 22 7.75v8.5C22 19.55 19.55 22 16.25 22h-8.5C4.45 22 2 19.55 2 16.25v-8.5C2 4.45 4.45 2 7.75 2zm0 1.5C5.3 3.5 3.5 5.3 3.5 7.75v8.5c0 2.45 1.8 4.25 4.25 4.25h8.5c2.45 0 4.25-1.8 4.25-4.25v-8.5c0-2.45-1.8-4.25-4.25-4.25h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-1.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+        </svg>
+      </a>
+
+      <!-- X -->
+      <a class="footer-sns__link"
+         href="https://x.com/BOILED_TODAI"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="footer-sns__icon">
+          <path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.2L6.6 22H2l7.4-8.5L1 2h6.3l4.3 5.6L18.9 2zm-1.1 18h1.7L6.2 3.9H4.4L17.8 20z"/>
+        </svg>
+      </a>
+
+        <!-- YouTube (red + white) -->
+        <a class="footer-sns__link" href="https://www.youtube.com/@boiledfile"
+        target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="footer-sns__icon">
+            <!-- red rounded rect -->
+            <path fill="#ff0000"
+            d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.7 4.6 12 4.6 12 4.6s-5.7 0-7.5.5A3 3 0 0 0 2.4 7.2 31.3 31.3 0 0 0 2 12a31.3 31.3 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 22 12a31.3 31.3 0 0 0-.4-4.8z"/>
+            <!-- play -->
+            <path fill="#ffffff" d="M10 15.5v-7l6 3.5-6 3.5z"/>
+        </svg>
+        </a>
+
+        <!-- LINE -->
+        <a class="footer-sns__link" href="https://lin.ee/JLG8Wu1" target="_blank" rel="noopener noreferrer" aria-label="LINE">
+            <svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="footer-sns__icon">
+            <!-- 320 -> 24 scale = 0.075 -->
+            <g transform="scale(0.075)">
+                <!-- green rounded square -->
+                <rect width="320" height="320" rx="72.14" fill="#06c755"/>
+
+                <!-- white speech bubble -->
+                <path fill="#ffffff" d="M266.66,144.92c0-47.74-47.86-86.58-106.69-86.58S53.28,97.18,53.28,144.92c0,42.8,38,78.65,89.22,85.42,3.48.75,8.21,2.29,9.4,5.26,1.08,2.7.71,6.93.35,9.65,0,0-1.25,7.53-1.52,9.13-.47,2.7-2.15,10.55,9.24,5.76s61.44-36.18,83.82-61.95h0C259.25,181.24,266.66,164,266.66,144.92Z"/>
+
+                <!-- LINE letters (green) -->
+                <path fill="#06c755" d="M231.16,172.49h-30a2,2,0,0,1-2-2v0h0V123.94h0v0a2,2,0,0,1,2-2h30a2,2,0,0,1,2,2v7.57a2,2,0,0,1-2,2H210.79v7.85h20.37a2,2,0,0,1,2,2V151a2,2,0,0,1-2,2H210.79v7.86h20.37a2,2,0,0,1,2,2v7.56A2,2,0,0,1,231.16,172.49Z"/>
+                <path fill="#06c755" d="M120.29,172.49a2,2,0,0,0,2-2v-7.56a2,2,0,0,0-2-2H99.92v-37a2,2,0,0,0-2-2H90.32a2,2,0,0,0-2,2v46.53h0v0a2,2,0,0,0,2,2h30Z"/>
+                <rect x="128.73" y="121.85" width="11.64" height="50.64" rx="2.04" fill="#06c755"/>
+                <path fill="#06c755" d="M189.84,121.85h-7.56a2,2,0,0,0-2,2v27.66l-21.3-28.77a1.2,1.2,0,0,0-.17-.21v0l-.12-.12,0,0-.11-.09-.06,0-.11-.08-.06,0-.11-.06-.07,0-.11,0-.07,0-.12,0-.08,0-.12,0h-.08l-.11,0h-7.71a2,2,0,0,0-2,2v46.56a2,2,0,0,0,2,2h7.57a2,2,0,0,0,2-2V142.81l21.33,28.8a2,2,0,0,0,.52.52h0l.12.08.06,0,.1.05.1,0,.07,0,.14,0h0a2.42,2.42,0,0,0,.54.07h7.52a2,2,0,0,0,2-2V123.89A2,2,0,0,0,189.84,121.85Z"/>
+            </g>
+            </svg>
+        </a>
+    </nav>
+  </div>
+
+  <small class="footer-copy">
+    © <span id="copyright-year"></span>
+    東京大学ストリートダンスサークル BOILED. All rights reserved.
+  </small>
+</footer>
+
+<script>
+(function() {
+  const COLORS = {
+    pink:   '#e879a0',
+    blue:   '#60a5fa',
+    green:  '#34d399',
+    yellow: '#fbbf24',
+    purple: '#a78bfa',
+    orange: '#fb923c',
+    red:    '#f87171',
+    sky:    '#38bdf8',
+    lime:   '#a3e635',
+    violet: '#c084fc',
+  };
+
+  const tooltipOpts = {
+    callbacks: { label: ctx => ` ${ctx.label}: ${ctx.parsed}%` }
+  };
+
+  function mk(id, legendId, labels, data, colors) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    new Chart(el, {
+      type: 'doughnut',
+      data: {
+        labels,
+        datasets: [{ data, backgroundColor: colors, borderWidth: 0 }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: tooltipOpts
+        }
+      }
+    });
+    const ul = document.getElementById(legendId);
+    if (!ul) return;
+    labels.forEach((label, i) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="chart-swatch" style="background:${colors[i]}"></span>${label}`;
+      ul.appendChild(li);
+    });
+  }
+
+  mk('c-gender', 'l-gender',
+    ['女子', '男子'],
+    [60, 40],
+    [COLORS.pink, COLORS.blue]
+  );
+
+  mk('c-univ', 'l-univ',
+    ['東大', '女子大', 'その他'],
+    [60, 20, 20],
+    [COLORS.blue, COLORS.pink, COLORS.green]
+  );
+
+  mk('c-dance', 'l-dance',
+    ['大学から', '高校から', '中学から', '小学校から', '幼稚園以前'],
+    [55, 18, 5, 15, 7],
+    [COLORS.blue, COLORS.green, COLORS.yellow, COLORS.orange, COLORS.purple]
+  );
+
+  mk('c-grade', 'l-grade',
+    ['学部1年', '学部2年', '学部3年', '大学院以降'],
+    [80, 15, 3, 2],
+    [COLORS.blue, COLORS.green, COLORS.yellow, COLORS.purple]
+  );
+
+  mk('c-faculty', 'l-faculty',
+    ['文系', '理系'],
+    [57, 43],
+    [COLORS.yellow, COLORS.sky]
+  );
+
+  mk('c-living', 'l-living',
+    ['実家', '一人暮らし', '寮'],
+    [60, 30, 10],
+    [COLORS.purple, COLORS.orange, COLORS.green]
+  );
+
+  mk('c-area', 'l-area',
+    ['都内', '神奈川', '埼玉', '千葉', '茨城'],
+    [64, 20, 8, 6, 2],
+    [COLORS.blue, COLORS.green, COLORS.yellow, COLORS.orange, COLORS.red]
+  );
+
+  mk('c-part', 'l-part',
+    ['なし', '週1〜2', '週3〜4', '週5以上'],
+    [12.5, 43.8, 38.5, 5.2],
+    [COLORS.sky, COLORS.green, COLORS.yellow, COLORS.orange]
+  );
+
+  mk('c-double-now', 'l-double-now',
+    ['はい', 'いいえ'],
+    [40, 60],
+    [COLORS.blue, COLORS.pink]
+  );
+
+  mk('c-double-past', 'l-double-past',
+    ['はい', 'いいえ'],
+    [60, 40],
+    [COLORS.pink, COLORS.blue]
+  );
+})();
+</script>
+
+<script>
+  // hamburger
+  (function(){
+    const btn = document.querySelector(".hamburger");
+    const nav = document.getElementById("site-nav");
+    if (!btn || !nav) return;
+
+    btn.addEventListener("click", () => {
+      const open = document.body.classList.toggle("is-menu-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    nav.addEventListener("click", (e) => {
+      if (e.target.closest("a")) {
+        document.body.classList.remove("is-menu-open");
+        btn.setAttribute("aria-expanded", "false");
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
