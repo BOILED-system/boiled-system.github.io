@@ -1841,3 +1841,22 @@ main{
   white-space: nowrap;
   border: 0;
 }
+
+/* 過去のイベント：年ごとの見出し */
+.pastEventsYear{ margin-top: 32px; }
+.pastEventsYear + .pastEventsYear{
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,.14);
+}
+.pastEventsYear__title{
+  font-family: "Oswald", sans-serif;
+  letter-spacing: .10em;
+  font-size: 32px;
+}
+.pastEventsYear .pastEventsGrid{ margin-top: 20px; }
+
+@media (max-width: 700px){
+  .pastEventsYear__title{ font-size: 26px; }
+  .pastEventsYear + .pastEventsYear{ margin-top: 40px; padding-top: 24px; }
+}
