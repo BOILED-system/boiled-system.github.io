@@ -1842,21 +1842,27 @@ main{
   border: 0;
 }
 
-/* 過去のイベント：年ごとの見出し */
-.pastEventsYear{ margin-top: 32px; }
+/* 過去のイベント：年ごとの見出し
+   区切り線の上下の余白（--pe-year-gap）を同じにして対称にする */
+.pastEventsYear{
+  --pe-year-gap: 56px;
+  margin-top: var(--pe-year-gap);
+}
 .pastEventsYear + .pastEventsYear{
-  margin-top: 56px;
-  padding-top: 32px;
+  padding-top: var(--pe-year-gap);
   border-top: 1px solid rgba(255,255,255,.14);
 }
+/* 書体・字間・行の高さはセクション見出し（.sectionHead__title）とそろえる */
 .pastEventsYear__title{
   font-family: "Oswald", sans-serif;
-  letter-spacing: .10em;
-  font-size: 32px;
+  font-weight: 600;
+  font-size: clamp(30px, 3.2vw, 44px);
+  letter-spacing: .08em;
+  line-height: 1.05;
 }
-.pastEventsYear .pastEventsGrid{ margin-top: 20px; }
+.pastEventsYear .pastEventsGrid{ margin-top: 24px; }
 
 @media (max-width: 700px){
-  .pastEventsYear__title{ font-size: 26px; }
-  .pastEventsYear + .pastEventsYear{ margin-top: 40px; padding-top: 24px; }
+  .pastEventsYear{ --pe-year-gap: 40px; }
+  .pastEventsYear .pastEventsGrid{ margin-top: 20px; }
 }
