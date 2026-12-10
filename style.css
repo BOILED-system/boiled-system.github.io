@@ -398,7 +398,6 @@ main{
   letter-spacing: 0.02em;
   line-height: 0.9;
   padding-right: 0.05em;
-  text-shadow: 0 6px 20px rgba(0,0,0,0.35);
 }
 
 .hero-lead{
@@ -1784,7 +1783,16 @@ main{
     text-align: center;
   }
 
+  /* 文字が80vwの枠より広いと右にだけはみ出して右寄りに見えるため、
+     枠を文字の幅に合わせ、親（中央揃え）の中央に置く */
   .page-home .hero-title__main{
+    width: auto;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    /* 最後の文字の後ろにも字間（.02em）が付くので、左にも同じだけ足して左右を釣り合わせる */
+    padding-left: 0.02em;
+    padding-right: 0;
     text-align: center;
     font-size: clamp(40px, 30vw, 140px);
   }
